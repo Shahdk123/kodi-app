@@ -1,4 +1,4 @@
-# كودي — Egyptian Arabic Python Tutor (Mobile App)
+# كودي — Arabic Coding and AI literacy Tutor 
 
 ## Architecture
 - **React Native + Expo** — mobile app (iOS & Android)
