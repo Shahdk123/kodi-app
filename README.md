@@ -1,4 +1,4 @@
-# كودي — Arabic Coding and AI literacy Tutor 
+# كودي — Arabic Coding and AI Literacy Tutor 
 
 ## Architecture
 - **React Native + Expo** — mobile app (iOS & Android)
